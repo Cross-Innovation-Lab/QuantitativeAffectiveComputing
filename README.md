@@ -1,4 +1,6 @@
-# Quantitative affective computing review
+# Quantitative Affective Computing
+
+# In this paper, having reflected on the shortcomings of the existing computational paradigm in affective computing—which is predominantly classification-oriented—we explore how human emotions are quantified and how these quantitative measures can help us understand emotional processes.
 
 Open `step6_cited.xlsx` for the **219 papers cited in the review**. Each row gives the information about cited source such as title and abstract. To reproduce deduplication and keyword screening, start with `step2_4datasets.xlsx`.
 
